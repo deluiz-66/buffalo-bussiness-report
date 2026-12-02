@@ -1,0 +1,6 @@
+Date,SalesReference,ProductID,ProductName,QuantitySold,SellingPrice,TotalSales,Customer
+2026-12-01,S001,P001,Maize Flour,60,1800,108000,Customer A
+2026-12-01,S002,P002,Sugar,10,4500,45000,Customer B
+2026-12-02,S003,P003,Rice,15,3500,52500,Customer C
+2026-12-02,S004,P004,Cooking Oil,8,2900,23200,Customer D
+2026-12-02,S005,P005,Milk,50,100,5000,Customer E

@@ -1,0 +1,6 @@
+ProductID,ProductName,Category,OpeningStock,StockReceived,StockSold,ClosingStock,BuyingPrice
+P001,Maize Flour,Food,0,100,60,40,1500
+P002,Sugar,Food,0,60,10,50,4000
+P003,Rice,Food,0,80,15,65,3000
+P004,Cooking Oil,Grocery,0,40,8,32,2500
+P005,Milk,Dairy,0,200,50,150,80
